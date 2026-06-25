@@ -1,0 +1,14 @@
+{
+    "users" : [
+        {
+            "id" : 1,
+            "firstName" : "Ahmad",
+            "lastName" : "Ali",
+            "Age" : 26,
+            "gender" : "male",
+            "email" : "Ahmad@gmail.com",
+            "password" : "12345",
+            "role" : "admin"
+        }
+    ]
+}
